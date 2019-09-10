@@ -2,14 +2,11 @@ Welcome to the MLGame wiki!
 
 ## 簡介
 
-MLGame 提供介面幫助遊戲分離控制操作的部分，並提供兩者之間的溝通介面，讓玩家可以透過撰寫程式來玩遊戲。本 wiki 提供遊戲架構設計建議與如何在遊戲開發中使用 API。
+MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透過撰寫程式來玩遊戲。本 wiki 介紹 MLGame 的運作方式與如何使用 API 來開發遊戲。
 
-### MLGame 下的遊戲結構
+## 基礎概念
 
-![Imgur](https://i.imgur.com/t7JEYDW.png)
+* [**遊戲架構設計**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%9E%B6%E6%A7%8B%E8%A8%AD%E8%A8%88)：介紹 MLGame 專案下的遊戲架構
+* [**機器學習模式**](https://github.com/LanKuDot/MLGame/wiki/%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F)：介紹機器學習模式如何被執行以及與玩家程式碼溝通的方法
+* [**以 `MLGame.py` 執行遊戲**](https://github.com/LanKuDot/MLGame/wiki/%E4%BB%A5-MLGame.py-%E5%95%9F%E5%8B%95%E9%81%8A%E6%88%B2)：介紹 `MLGame.py` 如何啟動遊戲
 
-遊戲會被分成
-* 遊戲端：遊戲主要運作的部分；
-* 機器學習端（控制端）：玩家撰寫程式玩遊戲的部分。因為可以用機器學習來幫助玩遊戲（當然也可以不用），所以稱為機器學習端。
-
-遊戲端將場景資訊傳送給機器學習端，機器學習端處理收到的資訊後，將產生的遊戲指令回傳給遊戲端供執行。
