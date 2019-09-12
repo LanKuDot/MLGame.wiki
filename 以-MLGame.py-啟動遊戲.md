@@ -16,7 +16,7 @@ arkanoid/
 ├── ml/            # 放置玩家程式碼的資料夾
 ├── __init__.py    # 使遊戲資料夾為一個 python package
 ├── main.py        # MLGame.py 啟動遊戲的主檔案
-└── communication.py    # 遊戲開法者提供給玩家的 API
+└── communication.py    # 遊戲開發者提供給玩家的 API
 
 ```
 
