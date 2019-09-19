@@ -74,7 +74,7 @@ MLGame 專案中的遊戲經常使用 `Rect` 來定義遊戲物件的位置及�
 MLGame 專案中的可視遊戲物件都會繼承自 `Sprite`，主要是為了利用 `Group` 來將可視物件一次畫到 surface 上，不需個別呼叫 `surface.blit()`。常用函式：
 
 * `pygame.sprite.Group() -> Group`：建立一個新的 group
-* `group.add(*sprites)`：將多個 sprite 加到 group 中，`sprites` 是一個 iterable object（像是 list 或 tuple）。只有尚未存在於該 group 中的 sprite 才會被加入
+* `group.add(*sprites)`：將多個 sprite 加到 group 中。`sprites` 指定一系列的 sprite，例如：`group.add(sprite_1, sprite_2, ...)`。只有尚未存在於該 group 中的 sprite 才會被加入
 * `group.remove(*sprites)`：將多個 sprite 從 group 中移除
 * `group.empty()`：清除所有在 group 中的 sprite
 * `group.draw(surface)`：將 group 內的 sprite 畫到指定的 `surface` 上，繪製 sprite 沒有先後順序。
