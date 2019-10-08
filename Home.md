@@ -20,7 +20,7 @@ MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透�
 
 ### 製作手動模式
 
-這一部分會製作出一個完整的貪食蛇遊戲
+這一部分會逐步製作出一個完整的貪食蛇遊戲
 
 * [**功能簡單的蛇**](https://github.com/LanKuDot/MLGame/wiki/%E5%8A%9F%E8%83%BD%E7%B0%A1%E5%96%AE%E7%9A%84%E8%9B%87)：一開始蛇只能爬行，再給個空間讓蛇行動
 * [**執行遊戲**](https://github.com/LanKuDot/MLGame/wiki/%E5%9F%B7%E8%A1%8C%E9%81%8A%E6%88%B2)：接著讓蛇動起來，發現蛇不受控
@@ -28,3 +28,9 @@ MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透�
 * [**蛇吃食物**](https://github.com/LanKuDot/MLGame/wiki/%E8%9B%87%E5%90%83%E9%A3%9F%E7%89%A9)：蛇朝著食物走，蛇咬了食物
 * [**遊戲結束**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E7%B5%90%E6%9D%9F)：小心！別撞了牆
 * [**顯示分數**](https://github.com/LanKuDot/MLGame/wiki/%E9%A1%AF%E7%A4%BA%E5%88%86%E6%95%B8)：吃了多少，100、200？
+
+### 支援 MLGame 遊戲選項
+
+MLGame 有多個啟動選項，要讓遊戲支援這些選項
+
+* [**遊戲控制選項**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%8E%A7%E5%88%B6%E9%81%B8%E9%A0%85)：手動模式、更新頻率、One-shot 模式
