@@ -15,3 +15,5 @@
   * [**顯示分數**](https://github.com/LanKuDot/MLGame/wiki/%E9%A1%AF%E7%A4%BA%E5%88%86%E6%95%B8)
 * **遊戲選項**
   * [**遊戲控制選項**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%8E%A7%E5%88%B6%E9%81%B8%E9%A0%85)
+  * [**記錄遊戲過程**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%98%E9%8C%84%E9%81%8A%E6%88%B2%E9%81%8E%E7%A8%8B)
+  * [**讀取遊戲紀錄檔**](https://github.com/LanKuDot/MLGame/wiki/%E8%AE%80%E5%8F%96%E9%81%8A%E6%88%B2%E7%B4%80%E9%8C%84%E6%AA%94)
