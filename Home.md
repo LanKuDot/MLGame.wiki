@@ -34,3 +34,5 @@ MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透�
 MLGame 有多個啟動選項，要讓遊戲支援這些選項
 
 * [**遊戲控制選項**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%8E%A7%E5%88%B6%E9%81%B8%E9%A0%85)：手動模式、更新頻率、One-shot 模式
+* [**記錄遊戲過程**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%98%E9%8C%84%E9%81%8A%E6%88%B2%E9%81%8E%E7%A8%8B)
+* [**讀取遊戲紀錄檔**](https://github.com/LanKuDot/MLGame/wiki/%E8%AE%80%E5%8F%96%E9%81%8A%E6%88%B2%E7%B4%80%E9%8C%84%E6%AA%94)
