@@ -5,7 +5,7 @@
 
 **遊戲製作教學**
 * **基礎**
-  * [**環境設置**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%AD%E7%BD%AE%E7%92%B0%E5%A2%83)
+  * [**設置環境**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%AD%E7%BD%AE%E7%92%B0%E5%A2%83)
   * [**pygame 簡介**](https://github.com/LanKuDot/MLGame/wiki/pygame-%E7%B0%A1%E4%BB%8B)
 * **手動模式**
   * [**功能簡單的蛇**](https://github.com/LanKuDot/MLGame/wiki/%E5%8A%9F%E8%83%BD%E7%B0%A1%E5%96%AE%E7%9A%84%E8%9B%87)
