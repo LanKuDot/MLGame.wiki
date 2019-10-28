@@ -39,6 +39,8 @@ MLGame 有多個啟動選項，要讓遊戲支援這些選項
 
 ### 製作機器學習模式
 
+使用機器學習模式，讓程式來玩遊戲
+
 * [**機器學習模式介紹**](https://github.com/LanKuDot/MLGame/wiki/%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F%E4%BB%8B%E7%B4%B9)：了解機器學習模式與手動模式的差別
 * [**建立機器學習模式**](https://github.com/LanKuDot/MLGame/wiki/%E5%BB%BA%E7%AB%8B%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F)：將遊戲改造成機器學習模式
 * [**制定機器學習端的 API**](https://github.com/LanKuDot/MLGame/wiki/%E5%88%B6%E5%AE%9A%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E7%AB%AF%E7%9A%84-API)：告訴玩家怎麼玩遊戲
