@@ -16,6 +16,7 @@ MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透�
 
 ### 基礎
 
+* [**設置環境**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%AD%E7%BD%AE%E7%92%B0%E5%A2%83)：如果還沒設置過 python 開發環境，可以參考這篇
 * [**pygame 簡介**](https://github.com/LanKuDot/MLGame/wiki/pygame-%E7%B0%A1%E4%BB%8B)：簡介 pygame 與常用的模組及函式
 
 ### 製作手動模式
