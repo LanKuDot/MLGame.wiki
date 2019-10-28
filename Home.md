@@ -36,3 +36,10 @@ MLGame 有多個啟動選項，要讓遊戲支援這些選項
 * [**遊戲控制選項**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%8E%A7%E5%88%B6%E9%81%B8%E9%A0%85)：手動模式、更新頻率、One-shot 模式
 * [**記錄遊戲過程**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%98%E9%8C%84%E9%81%8A%E6%88%B2%E9%81%8E%E7%A8%8B)
 * [**讀取遊戲紀錄檔**](https://github.com/LanKuDot/MLGame/wiki/%E8%AE%80%E5%8F%96%E9%81%8A%E6%88%B2%E7%B4%80%E9%8C%84%E6%AA%94)
+
+### 製作機器學習模式
+
+* [**機器學習模式介紹**](https://github.com/LanKuDot/MLGame/wiki/%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F%E4%BB%8B%E7%B4%B9)：了解機器學習模式與手動模式的差別
+* [**建立機器學習模式**](https://github.com/LanKuDot/MLGame/wiki/%E5%BB%BA%E7%AB%8B%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F)：將遊戲改造成機器學習模式
+* [**制定機器學習端的 API**](https://github.com/LanKuDot/MLGame/wiki/%E5%88%B6%E5%AE%9A%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E7%AB%AF%E7%9A%84-API)：告訴玩家怎麼玩遊戲
+* [**執行機器學習模式**](https://github.com/LanKuDot/MLGame/wiki/%E5%9F%B7%E8%A1%8C%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F)：讓程式來玩遊戲
