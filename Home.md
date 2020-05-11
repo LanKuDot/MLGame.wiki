@@ -1,5 +1,7 @@
 Welcome to the MLGame wiki!
 
+這份 Wiki 寫的時候是 Beta 4.1，所以教學無法使用在現在的版本。目前正在開發 Beta 7.0，等完成後會回來更新 Wiki。
+
 ## 簡介
 
 MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透過撰寫程式來玩遊戲。本 wiki 介紹 MLGame 的運作方式與如何使用 API 來開發遊戲。
