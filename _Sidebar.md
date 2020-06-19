@@ -1,12 +1,18 @@
-**基礎概念**
-* [**遊戲架構設計**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%9E%B6%E6%A7%8B%E8%A8%AD%E8%A8%88)
-* [**機器學習模式**](https://github.com/LanKuDot/MLGame/wiki/%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F)
-* [**以 `MLGame.py` 執行遊戲**](https://github.com/LanKuDot/MLGame/wiki/%E4%BB%A5-MLGame.py-%E5%95%9F%E5%8B%95%E9%81%8A%E6%88%B2)
+**MLGame 概觀**
+* [**以 `MLGame.py` 執行遊戲**](以-MLGame.py-執行遊戲)
+* [**機器學習模式**](機器學習模式)
+* [**手動模式**](手動模式)
+
+**MLGame 文件**
+* [**執行參數**](執行參數)
+* [**遊戲設置**](遊戲設置)
+* [**遊戲與 `MLPlay` 類別**](遊戲與-MLPlay-類別)
+* [**遊戲紀錄檔**](遊戲紀錄檔)
 
 **遊戲製作教學**
 * **基礎**
-  * [**設置環境**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%AD%E7%BD%AE%E7%92%B0%E5%A2%83)
-  * [**pygame 簡介**](https://github.com/LanKuDot/MLGame/wiki/pygame-%E7%B0%A1%E4%BB%8B)
+  * [**設置環境**](設置環境)
+  * [**pygame 簡介**](pygame-簡介)
 * **貪食蛇**
   * [**功能簡單的蛇**](功能簡單的蛇)
   * [**執行遊戲**](執行遊戲)

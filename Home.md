@@ -1,25 +1,30 @@
 Welcome to the MLGame wiki!
 
-這份 Wiki 寫的時候是 Beta 4.1，所以教學無法使用在現在的版本。目前正在開發 Beta 7.0，等完成後會回來更新 Wiki。
-
 ## 簡介
 
-MLGame 提供 API 幫助遊戲分離控制操作的部分，讓玩家可以透過撰寫程式來玩遊戲。本 wiki 介紹 MLGame 的運作方式與如何使用 API 來開發遊戲。
+MLGame 幫助遊戲分離控制的部份，讓玩家可以透過程式碼來玩遊戲。本 wiki 介紹 MLGame 的運作方式與如何使用 API 來執行遊戲。
 
-## 基礎概念
+## MLGame 概觀
 
-* [**遊戲架構設計**](https://github.com/LanKuDot/MLGame/wiki/%E9%81%8A%E6%88%B2%E6%9E%B6%E6%A7%8B%E8%A8%AD%E8%A8%88)：介紹 MLGame 專案下的遊戲架構
-* [**機器學習模式**](https://github.com/LanKuDot/MLGame/wiki/%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F)：介紹機器學習模式與其如何被執行
-* [**以 `MLGame.py` 執行遊戲**](https://github.com/LanKuDot/MLGame/wiki/%E4%BB%A5-MLGame.py-%E5%95%9F%E5%8B%95%E9%81%8A%E6%88%B2)：介紹 `MLGame.py` 如何啟動遊戲
+* [**以 `MLGame.py` 執行遊戲**](以-MLGame.py-執行遊戲)：介紹 MLGame 啟動流程
+* [**機器學習模式**](機器學習模式)：介紹 MLGame 如何執行機器學習模式
+* [**手動模式**](手動模式)：介紹 MLGame 如何執行手動模式
+
+## MLGame 文件
+
+* [**執行參數**](執行參數)：MLGame 可用的執行參數
+* [**遊戲設置**](遊戲設置)：遊戲在 MLGame 中的設定方式
+* [**遊戲與 `MLPlay` 類別**](遊戲與-MLPlay-類別)：詳細的遊戲與 `MLPlay` 類別的 API 文件
+* [**遊戲紀錄檔**](遊戲紀錄檔)：遊戲紀錄檔格式與如何讀取
 
 ## 遊戲製作教學
 
-在 MLGame 中的遊戲開發流程，會先以做出手動模式為目標，除了可以先遊玩，看看遊戲性，還可以確認遊戲核心有無問題。再以手動模式為基底，套用 MLGame 提供的 API，將遊戲改為機器學習模式。這裡以貪食蛇遊戲為例，逐步教學 MLGame 的遊戲製作流程與相關 API。本教學會需要擁有基礎的 python 概念，例如：資料結構（list、tuple、dict）、類別、類別繼承等。
+這一部份會先製作出一個獨立的貪食蛇遊戲（也就是可以不用透過 MLGame 執行），再介紹如何既有的遊戲導入到 MLGame 中執行。本教學會需要擁有基礎的 python 概念，如：資料結構（list、tuple、dict）、類別、類別繼承等。
 
 ### 基礎
 
-* [**設置環境**](https://github.com/LanKuDot/MLGame/wiki/%E8%A8%AD%E7%BD%AE%E7%92%B0%E5%A2%83)：如果還沒設置過 python 開發環境，可以參考這篇
-* [**pygame 簡介**](https://github.com/LanKuDot/MLGame/wiki/pygame-%E7%B0%A1%E4%BB%8B)：簡介 pygame 與常用的模組及函式
+* [**設置環境**](設置環境)：如果還沒設置過 python 開發環境，可以參考這篇
+* [**pygame 簡介**](pygame-簡介)：簡介 pygame 與常用的模組及函式
 
 ### 貪食蛇
 
