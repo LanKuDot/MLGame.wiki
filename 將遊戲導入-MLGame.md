@@ -216,6 +216,7 @@ GAME_VERSION = "1.0"
 GAME_PARAMS = {
     "()": {
         "prog": "snake",
+        "description": "A simple snake game",
         "game_usage": "%(prog)s"
     }
 }
@@ -232,7 +233,7 @@ GAME_SETUP = {
 
 貪食蛇遊戲沒有遊戲參數，所以 `GAME_PARAMS` 使用最簡單的格式。而貪食蛇遊戲只有一個玩家，所以要在 `"ml_clients"` 中指定一個機器學習端。
 
-到這裡使用 `python MLGame.py -f 10 -m snake` 來以手動模式執行貪食蛇，看看能不能在 MLGame 下正常執行。
+到這裡使用 `python MLGame.py -f 10 -m snake` 來以手動模式執行貪食蛇，看看能不能在 MLGame 下正常執行。使用 `python MLGame.py snake -h` 可以印出遊戲的幫助訊息。
 
 ### 機器學習端範例程式
 
