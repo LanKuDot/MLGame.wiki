@@ -16,6 +16,20 @@ python MLGame.py [options] <game_name> [game_params]
 
 MLGame 一開始會解析參數是否有效，也會讀取遊戲設定來解析遊戲參數。接著依照指定的執行模式執行遊戲，在手動模式中是直接執行遊戲，而在機器學習模式中會先檢查指定的玩家程式是否存在，接著才會配置資源給遊戲端與機器學習端，以執行遊戲。遊戲的詳細執行流程請見[手動模式](手動模式)與[機器學習模式](機器學習模式)。
 
+### 詳細程式架構
+
+下圖呈現詳細的 MLGame 程式架構：
+
+![Imgur](https://i.imgur.com/Ut0BDRs.png)
+
+* `MLGame.py`：程式進入點，會直接將執行權交給 `execution.py`
+* `execution.py` 檢查與解析輸入的參數，並決定要執行什麼模式
+* `Executor` 系列：MLGame 執行的核心，用來控制遊戲與玩家程式的執行流程。在啟動時指定的參數，會影響 `Executor` 的執行方式
+* `ProcessManager`：配置與管理要執行的 process，並為 process 之間設置溝通管道
+* `CommManager` 系列：負責遊戲端與機器學習端之間的溝通，`ProcessManager` 會產生溝通管道供 `CommManager` 使用
+* `class Game` 與 `class MLPlay`：由遊戲開發者與玩家提供的類別，提供指定的函式供 `Executor` 取得所需資料或是傳入資料執行
+* `Recorder`：紀錄遊戲過程並產生紀錄檔。無論什麼模式，遊戲的 `Executor` 會把收到的場景資訊與遊戲指令傳給 `Recorder`
+
 ## 結束執行
 
 MLGame 結束執行有三種情況：
