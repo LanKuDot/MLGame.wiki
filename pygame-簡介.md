@@ -37,7 +37,7 @@ pygame 的視窗，用來設置要顯示的內容。常用函式：
 
 ### [`pygame.Rect`](https://www.pygame.org/docs/ref/rect.html)
 
-MLGame 專案中的遊戲經常使用 `Rect` 來定義遊戲物件的位置及大小。`Rect` 的四個屬性為 `left`、`top`、`width`、`height`，`left`、`right` 即為該物件的左上角座標，同時也是物件的 xy 座標，`width`、`height` 則可以定義出矩形的大小。例如：
+MLGame 專案中的遊戲經常使用 `Rect` 來定義遊戲物件的位置及大小。`Rect` 的四個屬性為 `left`、`top`、`width`、`height`，`left`、`top` 即為該物件的左上角座標，同時也是物件的 xy 座標，`width`、`height` 則可以定義出矩形的大小。例如：
 
 ```
 >>> from pygame import Rect
