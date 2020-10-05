@@ -59,17 +59,19 @@ if __name__ == "__main__":
         elif key_pressed_list[pygame.K_RIGHT]: action = "RIGHT"
         else: action = "NONE"
 
-        return action
+        return {"ml": action}
 ```
+
+注意回傳值必須是一個 dict，裡面存有對應每個機器學習端名字的指令。
 
 ### 更新遊戲
 
 將 `while` 迴圈中更新遊戲相關的程式碼，放到 `update()` 中。MLGame 每一次都會執行遊戲類別的 `update()` 來讓遊戲持續進行：
 
 ```python
-    def update(self, action):
+    def update(self, action_dict):
         # Check the action
-        if action not in ("UP", "DOWN", "LEFT", "RIGHT", "NONE"):
+        if action_dict["ml"] not in ("UP", "DOWN", "LEFT", "RIGHT", "NONE"):
             action = "NONE"
 
         # Pass the command to the scene and get the status
@@ -183,7 +185,7 @@ class Snake:
     ...
 
     def get_player_scene_info(self):
-        return self._scene.get_scene_info()
+        return {"ml": self._scene.get_scene_info()}
 ```
 
 到此，貪食蛇遊戲準備好放到 MLGame 中了。

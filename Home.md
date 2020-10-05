@@ -4,6 +4,8 @@ Welcome to the MLGame wiki!
 
 MLGame 幫助遊戲分離控制的部份，讓玩家可以透過程式碼來玩遊戲。本 wiki 介紹 MLGame 的運作方式與如何使用 API 來執行遊戲。
 
+目前 wiki 對應的 MLGame 版本為 Beta 8.x
+
 ## MLGame 概觀
 
 * [**以 `MLGame.py` 啟動遊戲**](以-MLGame.py-啟動遊戲)：介紹 MLGame 啟動流程
